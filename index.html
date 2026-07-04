@@ -1,1157 +1,191 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Program Studi Pendidikan Biologi | UNTARA</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <title>Program Studi Pendidikan Biologi | Universitas Tangerang Raya</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
 
-<style>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-scroll-behavior:smooth;
-}
-
-body{
-font-family:'Poppins',sans-serif;
-background:#f5f8fc;
-color:#333;
-line-height:1.7;
-}
-
-a{
-text-decoration:none;
-color:inherit;
-}
-
-img{
-max-width:100%;
-display:block;
-}
-
-.container{
-width:90%;
-max-width:1200px;
-margin:auto;
-}
-
-/*======================
-NAVBAR
-======================*/
-
-nav{
-position:fixed;
-top:0;
-left:0;
-width:100%;
-background:#0d47a1;
-z-index:999;
-box-shadow:0 5px 20px rgba(0,0,0,.1);
-}
-
-.nav-container{
-display:flex;
-justify-content:space-between;
-align-items:center;
-padding:15px 0;
-}
-
-.logo{
-font-size:22px;
-font-weight:700;
-color:#fff;
-}
-
-.logo span{
-color:#ffd54f;
-}
-
-nav ul{
-display:flex;
-list-style:none;
-gap:25px;
-}
-
-nav ul li a{
-color:#fff;
-font-size:15px;
-font-weight:500;
-transition:.3s;
-}
-
-nav ul li a:hover{
-color:#ffd54f;
-}
-
-/*======================
-HERO
-======================*/
-
-.hero{
-height:100vh;
-background:linear-gradient(rgba(13,71,161,.8),rgba(13,71,161,.8)),
-url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80");
-background-size:cover;
-background-position:center;
-display:flex;
-align-items:center;
-color:#fff;
-text-align:center;
-}
-
-.hero-content{
-width:100%;
-}
-
-.hero h1{
-font-size:50px;
-font-weight:700;
-margin-bottom:15px;
-}
-
-.hero h2{
-font-size:24px;
-font-weight:400;
-margin-bottom:25px;
-}
-
-.hero p{
-max-width:800px;
-margin:auto;
-font-size:18px;
-}
-
-.btn{
-display:inline-block;
-margin-top:35px;
-padding:15px 35px;
-background:#ffd54f;
-color:#0d47a1;
-font-weight:600;
-border-radius:40px;
-transition:.3s;
-}
-
-.btn:hover{
-transform:translateY(-4px);
-}
-
-/*======================
-SECTION
-======================*/
-
-section{
-padding:90px 0;
-}
-
-.section-title{
-text-align:center;
-margin-bottom:50px;
-}
-
-.section-title h2{
-font-size:36px;
-color:#0d47a1;
-margin-bottom:10px;
-}
-
-.section-title p{
-color:#666;
-}
-
-/*======================
-CARD
-======================*/
-
-.card{
-background:#fff;
-border-radius:15px;
-padding:30px;
-box-shadow:0 15px 35px rgba(0,0,0,.08);
-margin-bottom:30px;
-}
-
-.info-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:20px;
-margin-top:40px;
-}
-
-.info-box{
-background:#0d47a1;
-color:#fff;
-padding:25px;
-border-radius:15px;
-text-align:center;
-transition:.3s;
-}
-
-.info-box:hover{
-transform:translateY(-8px);
-}
-
-.info-box i{
-font-size:35px;
-margin-bottom:15px;
-}
-
-.info-box h3{
-margin-bottom:10px;
-font-size:18px;
-}
-
-.profile-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-gap:30px;
-}
-
-.profile-card{
-background:#fff;
-padding:35px;
-border-radius:18px;
-box-shadow:0 15px 40px rgba(0,0,0,.08);
-transition:.3s;
-}
-
-.profile-card:hover{
-transform:translateY(-8px);
-}
-
-.profile-card i{
-font-size:55px;
-color:#0d47a1;
-margin-bottom:20px;
-}
-
-.profile-card h3{
-margin-bottom:15px;
-color:#0d47a1;
-}
-
-ul.misi{
-padding-left:20px;
-}
-
-ul.misi li{
-margin-bottom:12px;
-}
-
-footer{
-background:#0d47a1;
-color:#fff;
-padding:30px;
-text-align:center;
-margin-top:80px;
-}
-
-/*======================
-RESPONSIVE
-======================*/
-
-@media(max-width:900px){
-
-.hero h1{
-font-size:34px;
-}
-
-.hero h2{
-font-size:20px;
-}
-
-nav ul{
-display:none;
-}
-
-}
-
-</style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
 </head>
 
 <body>
 
-<nav>
+    <!-- ================= NAVBAR ================= -->
 
-<div class="container nav-container">
+    <header>
 
-<div class="logo">
-Pendidikan <span>Biologi</span>
-</div>
+        <div class="container">
 
-<ul>
+            <div class="logo">
 
-<li><a href="#tentang">Tentang</a></li>
+                <h2>Pendidikan Biologi</h2>
 
-<li><a href="#visi">Visi</a></li>
+            </div>
 
-<li><a href="#profil">Profil</a></li>
+            <nav>
 
-<li><a href="#cpl">CPL</a></li>
+                <ul>
 
-<li><a href="#kurikulum">Kurikulum</a></li>
+                    <li><a href="#">Beranda</a></li>
 
-<li><a href="#fgd">FGD</a></li>
+                    <li><a href="#">Profil</a></li>
 
-<li><a href="#mutu">Mutu</a></li>
+                    <li><a href="#">Akademik</a></li>
 
-<li><a href="#tracer">Tracer</a></li>
+                    <li><a href="#">Dosen</a></li>
 
-<li><a href="#download">Unduhan</a></li>
+                    <li><a href="#">Laboratorium</a></li>
 
-</ul>
+                    <li><a href="#">Penelitian</a></li>
 
-</div>
+                    <li><a href="#">Kontak</a></li>
 
-</nav>
+                </ul>
 
-<section class="hero">
+            </nav>
 
-<div class="container hero-content">
+        </div>
 
-<h1>PROGRAM STUDI<br>PENDIDIKAN BIOLOGI</h1>
+    </header>
 
-<h2>Universitas Tangerang Raya</h2>
+    <!-- ================= HERO ================= -->
 
-<p>
+    <section class="hero">
 
-Program Studi Pendidikan Biologi berkomitmen menghasilkan lulusan yang unggul sebagai pendidik profesional dan bioentrepreneur melalui implementasi Kurikulum Outcome Based Education (OBE).
+        <div class="overlay"></div>
 
-</p>
+        <div class="hero-content">
 
-<a href="#tentang" class="btn">
-Selengkapnya
-</a>
+            <h3>Universitas Tangerang Raya</h3>
 
-</div>
+            <h1>PROGRAM STUDI<br>PENDIDIKAN BIOLOGI</h1>
 
-</section>
+            <p>
 
-<section id="tentang">
+                Menyelenggarakan Program Studi yang unggul dan profesional
+                dalam mengkaji dan mengembangkan penelitian biologi
+                dengan memanfaatkan bahan alam serta menghasilkan
+                lulusan yang berjiwa <strong>Bio Edupreneur</strong>.
 
-<div class="container">
+            </p>
 
-<div class="section-title">
+            <div class="button-group">
 
-<h2>Tentang Program Studi</h2>
+                <a href="#" class="btn">Profil Prodi</a>
 
-<p>Pendidikan Biologi Universitas Tangerang Raya</p>
+                <a href="#" class="btn-outline">Pendaftaran</a>
 
-</div>
+            </div>
 
-<div class="card">
+        </div>
 
-<p>
+    </section>
 
-Program Studi Pendidikan Biologi merupakan salah satu program studi jenjang Sarjana (S1) Universitas Tangerang Raya (UNTARA). Saat ini program studi berada di bawah Fakultas Keguruan dan Ilmu Pendidikan (FKIP) dengan status akreditasi B.
+    <!-- ================= ABOUT ================= -->
 
-</p>
+    <section class="about">
 
-<br>
+        <div class="container">
 
-<p>
+            <div class="title">
 
-Program studi menyelenggarakan kegiatan akademik di Kampus A Tigaraksa dan Kampus B Cikokol Kota Tangerang. Kurikulum yang digunakan merupakan Kurikulum 2024 berbasis Outcome Based Education (OBE) yang mulai diterapkan pada Tahun Akademik 2024/2025.
+                <h2>Tentang Program Studi</h2>
 
-</p>
+                <div class="line"></div>
 
-</div>
+            </div>
 
-<div class="info-grid">
+            <p>
 
-<div class="info-box">
+                Program Studi Pendidikan Biologi Universitas Tangerang Raya
+                berkomitmen menghasilkan lulusan yang unggul,
+                profesional, inovatif,
+                adaptif terhadap perkembangan ilmu pengetahuan,
+                serta memiliki jiwa Bio Edupreneur melalui
+                pendidikan, penelitian, dan pengabdian kepada masyarakat.
 
-<i class="fa-solid fa-building-columns"></i>
+            </p>
 
-<h3>Fakultas</h3>
+        </div>
 
-<p>FKIP</p>
+    </section>
 
-</div>
+    <!-- ================= VISI ================= -->
 
-<div class="info-box">
+    <section class="vision">
 
-<i class="fa-solid fa-award"></i>
+        <div class="container">
 
-<h3>Akreditasi</h3>
+            <div class="card">
 
-<p>B</p>
+                <h2>Visi</h2>
 
-</div>
+                <p>
 
-<div class="info-box">
+                    Menyelenggarakan Program Studi yang unggul dan profesional
+                    dalam mengkaji dan mengembangkan penelitian biologi
+                    dengan memanfaatkan bahan alam
+                    serta menghasilkan lulusan yang berjiwa
+                    Bio Edupreneur.
 
-<i class="fa-solid fa-book"></i>
+                </p>
 
-<h3>Kurikulum</h3>
+            </div>
 
-<p>OBE 2024</p>
+        </div>
 
-</div>
+    </section>
 
-<div class="info-box">
+    <!-- ================= MISI ================= -->
 
-<i class="fa-solid fa-graduation-cap"></i>
+    <section class="mission">
 
-<h3>Total SKS</h3>
+        <div class="container">
 
-<p>150 SKS</p>
+            <h2>Misi</h2>
 
-</div>
+            <ol>
 
-</div>
+                <li>Menyelenggarakan pendidikan, penelitian, dan pengembangan biologi.</li>
 
-</div>
+                <li>Membentuk lulusan yang profesional dan berjiwa kewirausahaan.</li>
 
-</section>
+                <li>Mengembangkan kemampuan mahasiswa dalam IPTEK serta komunikasi ilmiah.</li>
 
-<section id="visi">
+            </ol>
 
-<div class="container">
+        </div>
 
-<div class="section-title">
+    </section>
 
-<h2>Visi, Misi dan Tujuan</h2>
+    <!-- ================= FOOTER ================= -->
 
-</div>
+    <footer>
 
-<div class="card">
+        <div class="container">
 
-<h3>Visi</h3>
+            <h3>Program Studi Pendidikan Biologi</h3>
 
-<p>
+            <p>Universitas Tangerang Raya</p>
 
-Silakan ganti dengan visi resmi Program Studi Pendidikan Biologi.
+            <p>© 2026 All Rights Reserved.</p>
 
-</p>
+        </div>
 
-<br>
+    </footer>
 
-<h3>Misi</h3>
-
-<ul class="misi">
-
-<li>Silakan isi misi pertama.</li>
-
-<li>Silakan isi misi kedua.</li>
-
-<li>Silakan isi misi ketiga.</li>
-
-</ul>
-
-<br>
-
-<h3>Tujuan</h3>
-
-<p>
-
-Silakan isi tujuan resmi program studi.
-
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-<section id="profil">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>Profil Lulusan</h2>
-
-<p>Kurikulum Outcome Based Education (OBE)</p>
-
-</div>
-
-<div class="profile-grid">
-
-<div class="profile-card">
-
-<i class="fa-solid fa-chalkboard-user"></i>
-
-<h3>Calon Pendidik</h3>
-
-<p>
-
-Lulusan dipersiapkan menjadi pendidik profesional yang mampu merancang, melaksanakan, mengevaluasi, dan mengembangkan pembelajaran biologi berbasis teknologi, inovatif, serta sesuai kebutuhan abad ke-21.
-
-</p>
-
-</div>
-
-<div class="profile-card">
-
-<i class="fa-solid fa-seedling"></i>
-
-<h3>Bioentrepreneur</h3>
-
-<p>
-
-Lulusan mampu mengembangkan usaha berbasis biologi dan pendidikan biologi melalui pemanfaatan sumber daya hayati lokal secara kreatif, inovatif, dan berkelanjutan.
-
-</p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-<!-- =========================
-CPL
-========================= -->
-
-<section id="cpl">
-
-<div class="container">
-
-<div class="section-title">
-<h2>Capaian Pembelajaran Lulusan (CPL)</h2>
-<p>9 CPL Terintegrasi Kurikulum OBE</p>
-</div>
-
-<style>
-
-.accordion{
-margin:20px 0;
-}
-
-.accordion-item{
-background:#fff;
-border-radius:12px;
-margin-bottom:15px;
-box-shadow:0 8px 25px rgba(0,0,0,.08);
-overflow:hidden;
-}
-
-.accordion-header{
-padding:20px;
-cursor:pointer;
-font-weight:600;
-background:#0d47a1;
-color:#fff;
-display:flex;
-justify-content:space-between;
-align-items:center;
-}
-
-.accordion-content{
-display:none;
-padding:20px;
-}
-
-.accordion-item.active .accordion-content{
-display:block;
-}
-
-</style>
-
-<div class="accordion">
-
-<div class="accordion-item">
-<div class="accordion-header">
-<span>CPL-1 Penguasaan Sains dan Pola Pikir Saintifik</span>
-<i class="fa fa-plus"></i>
-</div>
-<div class="accordion-content">
-Menguasai konsep-konsep biologi dan mampu berpikir logis, kritis, sistematis, serta mampu menyelesaikan permasalahan IPTEK dan lingkungan.
-</div>
-</div>
-
-<div class="accordion-item">
-<div class="accordion-header">
-<span>CPL-2 Kompetensi Pedagogik</span>
-<i class="fa fa-plus"></i>
-</div>
-<div class="accordion-content">
-Mampu merancang, melaksanakan, mengevaluasi, dan mengembangkan pembelajaran biologi yang inovatif.
-</div>
-</div>
-
-<div class="accordion-item">
-<div class="accordion-header">
-<span>CPL-3 Literasi Digital</span>
-<i class="fa fa-plus"></i>
-</div>
-<div class="accordion-content">
-Menggunakan teknologi informasi dalam pembelajaran, penelitian, maupun pengembangan media pembelajaran.
-</div>
-</div>
-
-<div class="accordion-item">
-<div class="accordion-header">
-<span>CPL-4 Kemampuan Penelitian</span>
-<i class="fa fa-plus"></i>
-</div>
-<div class="accordion-content">
-Merancang dan melaksanakan penelitian pendidikan biologi secara ilmiah.
-</div>
-</div>
-
-<div class="accordion-item">
-<div class="accordion-header">
-<span>CPL-5 Evaluasi Pembelajaran</span>
-<i class="fa fa-plus"></i>
-</div>
-<div class="accordion-content">
-Mengembangkan instrumen evaluasi dan penjaminan mutu pembelajaran.
-</div>
-</div>
-
-<div class="accordion-item">
-<div class="accordion-header">
-<span>CPL-6 Pengelolaan Laboratorium</span>
-<i class="fa fa-plus"></i>
-</div>
-<div class="accordion-content">
-Mengelola laboratorium biologi sesuai standar K3 dan biosafety.
-</div>
-</div>
-
-<div class="accordion-item">
-<div class="accordion-header">
-<span>CPL-7 Bioentrepreneurship</span>
-<i class="fa fa-plus"></i>
-</div>
-<div class="accordion-content">
-Mengembangkan inovasi usaha berbasis biologi dan potensi sumber daya hayati.
-</div>
-</div>
-
-<div class="accordion-item">
-<div class="accordion-header">
-<span>CPL-8 Komunikasi dan Kolaborasi</span>
-<i class="fa fa-plus"></i>
-</div>
-<div class="accordion-content">
-Berkomunikasi efektif dengan peserta didik, sejawat, dan masyarakat.
-</div>
-</div>
-
-<div class="accordion-item">
-<div class="accordion-header">
-<span>CPL-9 Pengambilan Keputusan</span>
-<i class="fa fa-plus"></i>
-</div>
-<div class="accordion-content">
-Mengambil keputusan berdasarkan analisis data, literasi sains, dan etika akademik.
-</div>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- =========================
-KURIKULUM
-========================= -->
-
-<section id="kurikulum">
-
-<div class="container">
-
-<div class="section-title">
-<h2>Kurikulum & Struktur Mata Kuliah</h2>
-<p>Perbandingan Kurikulum 2020 dan Kurikulum 2024/OBE</p>
-</div>
-
-<style>
-
-.table-wrap{
-overflow:auto;
-}
-
-table{
-width:100%;
-border-collapse:collapse;
-background:#fff;
-border-radius:12px;
-overflow:hidden;
-box-shadow:0 10px 30px rgba(0,0,0,.08);
-}
-
-th{
-background:#0d47a1;
-color:#fff;
-padding:16px;
-}
-
-td{
-padding:14px;
-border-bottom:1px solid #eee;
-}
-
-tr:nth-child(even){
-background:#f8fbff;
-}
-
-.timeline{
-display:flex;
-justify-content:space-between;
-margin-top:60px;
-flex-wrap:wrap;
-gap:15px;
-}
-
-.time-item{
-flex:1;
-min-width:100px;
-background:#0d47a1;
-color:#fff;
-text-align:center;
-padding:20px;
-border-radius:12px;
-font-weight:600;
-}
-
-</style>
-
-<div class="table-wrap">
-
-<table>
-
-<tr>
-<th>Aspek</th>
-<th>2020</th>
-<th>2024 / OBE</th>
-</tr>
-
-<tr>
-<td>Fakultas</td>
-<td>FEBIS</td>
-<td>FKIP</td>
-</tr>
-
-<tr>
-<td>Total SKS</td>
-<td>144</td>
-<td>150</td>
-</tr>
-
-<tr>
-<td>Profil Lulusan</td>
-<td>5 Profil</td>
-<td>2 Profil</td>
-</tr>
-
-<tr>
-<td>CPL</td>
-<td>47 Butir</td>
-<td>9 CPL Terintegrasi</td>
-</tr>
-
-<tr>
-<td>Bahan Kajian</td>
-<td>12</td>
-<td>8</td>
-</tr>
-
-<tr>
-<td>Pendekatan</td>
-<td>KKNI, SN-Dikti, MBKM</td>
-<td>KKNI, SN-Dikti, MBKM, OBE</td>
-</tr>
-
-<tr>
-<td>Mata Kuliah Baru</td>
-<td>-</td>
-<td>
-Artificial Intelligence,
-Media Pembelajaran Digital,
-English for Education,
-Public Speaking,
-Leadership
-</td>
-</tr>
-
-</table>
-
-</div>
-
-<h3 style="margin-top:60px;color:#0d47a1;">
-Perkembangan Kurikulum
-</h3>
-
-<div class="timeline">
-
-<div class="time-item">1996</div>
-
-<div class="time-item">2002</div>
-
-<div class="time-item">2006</div>
-
-<div class="time-item">2011<br>KBK</div>
-
-<div class="time-item">2015<br>KKNI</div>
-
-<div class="time-item">2020</div>
-
-<div class="time-item">2024<br>OBE</div>
-
-</div>
-
-</div>
-
-</section>
-<!-- =========================
-FGD
-========================= -->
-
-<section id="fgd">
-
-<div class="container">
-
-<div class="section-title">
-<h2>Proses Penyusunan Kurikulum</h2>
-<p>Kurikulum disusun secara partisipatif bersama berbagai pemangku kepentingan.</p>
-</div>
-
-<style>
-
-.flow{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:20px;
-margin-top:40px;
-}
-
-.flow-box{
-background:#fff;
-padding:30px;
-border-radius:15px;
-text-align:center;
-box-shadow:0 10px 30px rgba(0,0,0,.08);
-transition:.3s;
-}
-
-.flow-box:hover{
-transform:translateY(-8px);
-}
-
-.flow-box i{
-font-size:45px;
-color:#0d47a1;
-margin-bottom:15px;
-}
-
-</style>
-
-<div class="flow">
-
-<div class="flow-box">
-<i class="fa-solid fa-magnifying-glass"></i>
-<h3>Evaluasi Kurikulum</h3>
-<p>Evaluasi terhadap kurikulum yang sedang berjalan.</p>
-</div>
-
-<div class="flow-box">
-<i class="fa-solid fa-users"></i>
-<h3>FGD Perumusan</h3>
-<p>Diskusi bersama dosen, alumni, sekolah mitra, pengguna lulusan dan mahasiswa.</p>
-</div>
-
-<div class="flow-box">
-<i class="fa-solid fa-circle-check"></i>
-<h3>FGD Finalisasi</h3>
-<p>Validasi akhir terhadap CPL, bahan kajian, dan struktur kurikulum.</p>
-</div>
-
-<div class="flow-box">
-<i class="fa-solid fa-book-open"></i>
-<h3>Kurikulum OBE</h3>
-<p>Pengesahan Kurikulum Outcome Based Education Tahun 2024.</p>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- =========================
-MUTU
-========================= -->
-
-<section id="mutu">
-
-<div class="container">
-
-<div class="section-title">
-<h2>Penjaminan Mutu Akademik</h2>
-</div>
-
-<div class="info-grid">
-
-<div class="info-box">
-<i class="fa-solid fa-building"></i>
-<h3>LPP & LPPMP</h3>
-<p>Lembaga penjaminan mutu universitas.</p>
-</div>
-
-<div class="info-box">
-<i class="fa-solid fa-shield-halved"></i>
-<h3>SPMI</h3>
-<p>Sistem Penjaminan Mutu Internal.</p>
-</div>
-
-<div class="info-box">
-<i class="fa-solid fa-rotate"></i>
-<h3>PPEPP</h3>
-<p>Penetapan, Pelaksanaan, Evaluasi, Pengendalian dan Peningkatan.</p>
-</div>
-
-<div class="info-box">
-<i class="fa-solid fa-handshake"></i>
-<h3>Stakeholder</h3>
-<p>Evaluasi dilakukan bersama pengguna lulusan dan mitra.</p>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- =========================
-TRACER
-========================= -->
-
-<section id="tracer">
-
-<div class="container">
-
-<div class="section-title">
-<h2>Tracer Study & Kerja Sama Mitra</h2>
-</div>
-
-<div class="card">
-
-<p>
-
-Program Studi secara rutin melaksanakan tracer study untuk memperoleh informasi mengenai masa tunggu lulusan, relevansi pekerjaan, serta masukan dari pengguna lulusan.
-
-</p>
-
-<br>
-
-<ul class="misi">
-
-<li>e-Campus UNTARA</li>
-<li>Google Form</li>
-<li>Media Sosial</li>
-<li>Telepon</li>
-<li>Kunjungan ke Sekolah Mitra</li>
-
-</ul>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- =========================
-DOWNLOAD
-========================= -->
-
-<section id="download">
-
-<div class="container">
-
-<div class="section-title">
-<h2>Unduhan Dokumen</h2>
-</div>
-
-<style>
-
-.download-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:25px;
-}
-
-.download-card{
-
-background:#fff;
-padding:30px;
-border-radius:15px;
-text-align:center;
-box-shadow:0 10px 30px rgba(0,0,0,.08);
-transition:.3s;
-
-}
-
-.download-card:hover{
-
-transform:translateY(-8px);
-
-}
-
-.download-card i{
-
-font-size:55px;
-color:#d32f2f;
-margin-bottom:20px;
-
-}
-
-.download-card a{
-
-display:inline-block;
-margin-top:20px;
-padding:12px 25px;
-background:#0d47a1;
-color:#fff;
-border-radius:30px;
-
-}
-
-</style>
-
-<div class="download-grid">
-
-<div class="download-card">
-
-<i class="fa-solid fa-file-pdf"></i>
-
-<h3>Kurikulum 2024 OBE</h3>
-
-<a href="#">Download</a>
-
-</div>
-
-<div class="download-card">
-
-<i class="fa-solid fa-file-pdf"></i>
-
-<h3>Struktur Mata Kuliah</h3>
-
-<a href="#">Download</a>
-
-</div>
-
-<div class="download-card">
-
-<i class="fa-solid fa-file-pdf"></i>
-
-<h3>Panduan Akademik</h3>
-
-<a href="#">Download</a>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<footer>
-
-<div class="container">
-
-<h3>Program Studi Pendidikan Biologi</h3>
-
-<p>Fakultas Keguruan dan Ilmu Pendidikan</p>
-
-<p>Universitas Tangerang Raya</p>
-
-<br>
-
-<p>© 2026 All Rights Reserved.</p>
-
-</div>
-
-</footer>
-
-<button id="topBtn">
-
-<i class="fa-solid fa-arrow-up"></i>
-
-</button>
-
-<style>
-
-#topBtn{
-
-position:fixed;
-bottom:25px;
-right:25px;
-width:50px;
-height:50px;
-border:none;
-border-radius:50%;
-background:#0d47a1;
-color:#fff;
-font-size:18px;
-cursor:pointer;
-display:none;
-box-shadow:0 10px 25px rgba(0,0,0,.2);
-
-}
-
-</style>
-
-<script>
-
-document.querySelectorAll(".accordion-header").forEach(item=>{
-
-item.addEventListener("click",()=>{
-
-item.parentElement.classList.toggle("active");
-
-});
-
-});
-
-const btn=document.getElementById("topBtn");
-
-window.onscroll=function(){
-
-if(document.documentElement.scrollTop>300){
-
-btn.style.display="block";
-
-}else{
-
-btn.style.display="none";
-
-}
-
-};
-
-btn.onclick=function(){
-
-window.scrollTo({
-
-top:0,
-
-behavior:"smooth"
-
-});
-
-};
-
-</script>
+    <script src="script.js"></script>
 
 </body>
 
